@@ -16,9 +16,7 @@ service and no LLM.
 "Accepted connection from 10.0.1.2 port 22"  ┘
 ```
 
-> A hosted demo (which seeds itself on boot, so it's instantly alive) will live at
-> `logdrain.lucashvieira.dev`. Until then it runs locally in a minute — see
-> [Run it locally](#run-it-locally).
+> **Live demo:** https://logdrain.lucashvieira.dev — it seeds itself on boot, so it's instantly alive. Or run it locally in a minute, see [Run it locally](#run-it-locally).
 
 ## The interesting part: a from-scratch Drain parser
 
